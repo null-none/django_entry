@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "django-entry"
+version = "0.1.0"
+description = "Minimal content + revision-history models for Django: markdown content, titled revisions, diffing. No permissions, no hierarchy, no plugins, no views."
+requires-python = ">=3.10"
+dependencies = [
+    "Django>=4.2",
+    "Markdown>=3.4",
+]
+
+[tool.setuptools.packages.find]
+where = [".."]
+include = ["django_entry*"]
