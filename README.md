@@ -21,7 +21,3 @@ class PostRevision(AbstractEntryRevision):
     class Meta(AbstractEntryRevision.Meta):
         unique_together = ("post", "revision_number")
 ```
-
-```bash
-pip install -e ./django_entry
-```
